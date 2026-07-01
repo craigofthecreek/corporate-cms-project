@@ -1,0 +1,6 @@
+{
+  "name": "Corporate CMS",
+  "description": "Full-stack Content Management System with Express backend, PostgreSQL database, and integrated role-based security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
